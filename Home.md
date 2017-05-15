@@ -1,5 +1,3 @@
-# SkyHub PHP SDK
-
 ## Instalação
 ```
 composer require bbarreto/skyhub-php-sdk
