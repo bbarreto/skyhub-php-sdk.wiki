@@ -24,15 +24,6 @@ $retorno = $skyhub->products($sku)->update([
 ]);
 ```
 
-### Inserir variação de um produto
-``` php
-$retorno = $skyhub->products($sku)->addVariation([
-    "sku"=> "TESTEABC_VAR1",
-    "qty"=> 100,
-    "ean"=> "9823093830285"
-]);
-```
-
 ### Excluir produto por SKU
 ``` php
 $retorno = $skyhub->products($sku)->delete();
