@@ -1,6 +1,6 @@
 ### Listar produtos
 ``` php
-$retorno = $skyhub->products()->get(1, 10);
+$retorno = $skyhub->products()->get($page, $per_page);
 ```
 
 ### Pesquisar produto por SKU
@@ -19,14 +19,14 @@ $retorno = $skyhub->products()->insert([
 
 ### Atualizar dados de um produto
 ``` php
-$retorno = $skyhub->products(102)->update([
+$retorno = $skyhub->products($sku)->update([
     'name'=>'Mesa Lateral Paleta 40x40 Vermelha - TESTE 2'
 ]);
 ```
 
 ### Inserir variação de um produto
 ``` php
-$retorno = $skyhub->products('TESTEABC')->addVariation([
+$retorno = $skyhub->products($sku)->addVariation([
     "sku"=> "TESTEABC_VAR1",
     "qty"=> 100,
     "ean"=> "9823093830285"
@@ -35,7 +35,7 @@ $retorno = $skyhub->products('TESTEABC')->addVariation([
 
 ### Excluir produto por SKU
 ``` php
-$retorno = $skyhub->products('TESTEABC')->delete();
+$retorno = $skyhub->products($sku)->delete();
 ```
 
 ### Listar todas as URLs de um produto
