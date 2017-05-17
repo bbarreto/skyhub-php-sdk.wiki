@@ -3,13 +3,29 @@
 composer require bbarreto/skyhub-php-sdk
 ```
 
-## Autenticando a SDK
+## Autenticando
 
 ``` php
 include 'vendor/autoload.php';
 use Skyhub\Marketplace;
 $skyhub = new Skyhub\Marketplace();
 $skyhub->setAuth('<user_skyhub>', '<api_key>');
+```
+
+### Alterar endpoint da API
+```php
+$skyhub->setEndpoint('https://localhost:8888/');
+```
+
+### Definir user-agent para as chamadas
+```php
+$skyhub->setUserAgent('lojaXYZ');
+```
+
+### Definir gerente de contas
+O ID do gerente de contas serve para o processo de homologação. Deve ser fornecido pela SkyHub.
+```php
+$skyhub->setAccountManager('xW4o97fSesEw');
 ```
 
 ## Produtos
