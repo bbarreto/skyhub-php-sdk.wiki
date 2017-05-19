@@ -5,11 +5,11 @@ $queue = $skyhub->queue();
 
 ### Recuperar pedido
 ``` php
-$order = $queue()->get();
+$order = $queue->get();
 ```
 
 ### Excluir item da fila
 ``` php
 $queue->setId($order['code']);
-$delete = $queue()->delete();
+$delete = $queue->delete();
 ```
