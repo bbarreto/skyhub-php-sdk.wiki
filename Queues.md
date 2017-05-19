@@ -1,9 +1,15 @@
-### Recuperar item
+### Iniciar fila
 ``` php
-$retorno = $skyhub->queue()->get();
+$queue = $skyhub->queue();
+```
+
+### Recuperar pedido
+``` php
+$order = $queue()->get();
 ```
 
 ### Excluir item da fila
 ``` php
-$retorno = $skyhub->queue()->delete();
+$queue->setId($order['code']);
+$delete = $queue()->delete();
 ```
