@@ -22,5 +22,5 @@ $retorno = $skyhub->products()->variations()->update('TESTEABC_VAR1', [
 
 ### Excluir variação de um produto
 ``` php
-$retorno = $skyhub->products()->variations->delete('TESTEABC_VAR1');
+$retorno = $skyhub->products()->variations()->delete('TESTEABC_VAR1');
 ```
